@@ -9,23 +9,26 @@ TypeScript · Node.js · NestJS · PostgreSQL · React · Next.js
 ### Also worked with
 - **Languages:** JavaScript, SQL, Python, Java, C#, Go
 - **Backend:** FastAPI, Spring Boot, REST APIs, Prisma, TypeORM
-- **Data and messaging:** MySQL, MongoDB, Redis, RabbitMQ, Kafka
+- **Data and messaging:** MySQL, MongoDB, Redis, RabbitMQ, Kafka; outbox, idempotent consumers, sagas
 - **Cloud and DevOps:** AWS (S3, Cognito), Docker, Kubernetes, Terraform, GitHub Actions
-- **Quality and observability:** TDD, integration testing, OpenTelemetry, Sentry, SigNoz
+- **Quality and observability:** TDD, Vitest, pytest, Testcontainers, OpenTelemetry,
+  Grafana (Tempo, Loki, Prometheus), Sentry, SigNoz
 - **AI:** AI agents, RAG, MCP, structured outputs
 
 ### Portfolio
 - **[FbbStock: Inventory Management Platform](https://github.com/FelipeBisotto/inventory-management-platform)**
   Full stack inventory system built solo: FastAPI, PostgreSQL, React and TypeScript.
   Stock as an auditable ledger with concurrency-safe sales, dashboard, CSV/PDF reports and a
-  natural-language assistant. 123 tests (97% backend coverage), CI, requirements docs and ADRs.
+  natural-language assistant. A RabbitMQ worker reserves and releases stock for orders,
+  idempotently. Traces, metrics and logs over OpenTelemetry. 146 tests (95% backend coverage),
+  CI, requirements docs and ADRs.
 - **[FbbStock Platform](https://github.com/FelipeBisotto/fbbstock-platform)**
   The services around FbbStock. An Order & Checkout service (NestJS, PostgreSQL, RabbitMQ)
   that confirms orders through a saga with the inventory, with a transactional outbox, idempotent
   consumers, retries and a dead letter queue, tested against real databases with Testcontainers.
   A shared OpenTelemetry stack (Collector, Tempo, Prometheus, Loki, Grafana) where one trace
-  follows an order across both services and the broker. Planned: an AI service that uses the
-  FbbStock API as tools.
+  follows an order across both services and the broker. 45 tests, CI and ADRs. Next: an AI
+  service that uses the FbbStock API as tools.
 
 ### University projects
 Team projects from my Software Engineering degree at PUCRS.
