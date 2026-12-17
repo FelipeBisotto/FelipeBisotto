@@ -19,6 +19,11 @@ TypeScript · Node.js · NestJS · PostgreSQL · React · Next.js
   Full stack inventory system built solo: FastAPI, PostgreSQL, React and TypeScript.
   Stock as an auditable ledger with concurrency-safe sales, dashboard, CSV/PDF reports and a
   natural-language assistant. 123 tests (97% backend coverage), CI, requirements docs and ADRs.
+- **[FbbStock Platform](https://github.com/FelipeBisotto/fbbstock-platform)**
+  The services around FbbStock. Ready: an OpenTelemetry observability stack (Collector,
+  Tempo, Prometheus, Loki, Grafana) with traces, metrics and logs linked to each other,
+  smoke-tested in CI. Planned: an Order & Checkout service (NestJS, RabbitMQ, outbox, saga)
+  and an AI service that uses the FbbStock API as tools.
 
 ### University projects
 Team projects from my Software Engineering degree at PUCRS.
