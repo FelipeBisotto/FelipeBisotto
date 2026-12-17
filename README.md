@@ -29,7 +29,8 @@ Team projects from my Software Engineering degree at PUCRS.
 - **[WimBelemDon+ API](https://github.com/AGES-WimBelemDon/backend)**
   NestJS, Prisma. My part: student, activity and assessment modules, unit tests.
 - **[Escapa! API](https://github.com/AGES-ESCAPA/Backend)**
-  Java, Spring Boot. My part: course modules feature, admin endpoints, tests.
+  Java, Spring Boot. One of the project managers; also built the course modules feature,
+  admin endpoints and tests.
 - **[RSA-PSS digital signatures](https://github.com/FelipeBisotto/assinatura-digital-rsa)**
   Python, cryptography.
 
