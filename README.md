@@ -1,0 +1,33 @@
+# Felipe Bisotto
+
+Full Stack Software Engineer in Porto Alegre, Brazil, with a strong backend focus.
+4+ years building APIs, ERP integrations, async workflows and AI-powered automation.
+
+### Core stack
+TypeScript · Node.js · NestJS · PostgreSQL · React · Next.js
+
+### Also worked with
+- **Languages:** JavaScript, SQL, Python, Java, C#, Go
+- **Backend:** FastAPI, Spring Boot, REST APIs, Prisma, TypeORM
+- **Data and messaging:** MySQL, MongoDB, Redis, RabbitMQ, Kafka
+- **Cloud and DevOps:** AWS (S3, Cognito), Docker, Kubernetes, Terraform, GitHub Actions
+- **Quality and observability:** TDD, integration testing, OpenTelemetry, Sentry, SigNoz
+- **AI:** AI agents, RAG, MCP, structured outputs
+
+### Portfolio
+_Coming soon._
+
+### University projects
+Team projects from my Software Engineering degree at PUCRS.
+
+- **[Amores Fati Hub API](https://github.com/amores-fati/hub-backend)**
+  NestJS, TypeORM, hexagonal architecture. My part: database migrations, e2e tests,
+  reports and XLSX export, password reset.
+- **[WimBelemDon+ API](https://github.com/AGES-WimBelemDon/backend)**
+  NestJS, Prisma. My part: student, activity and assessment modules, unit tests.
+- **[Escapa! API](https://github.com/AGES-ESCAPA/Backend)**
+  Java, Spring Boot. My part: course modules feature, admin endpoints, tests.
+- **[RSA-PSS digital signatures](https://github.com/FelipeBisotto/assinatura-digital-rsa)**
+  Python, cryptography.
+
+[LinkedIn](https://www.linkedin.com/in/felipe-bento-bisotto) · [felipebisotto.com](https://felipebisotto.com)
