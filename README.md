@@ -18,7 +18,7 @@ TypeScript · Node.js · NestJS · PostgreSQL · React · Next.js
 - **[FbbStock: Inventory Management Platform](https://github.com/FelipeBisotto/inventory-management-platform)**
   Full stack inventory system built solo: FastAPI, PostgreSQL, React and TypeScript.
   Stock as an auditable ledger with concurrency-safe sales, dashboard, CSV/PDF reports and a
-  natural-language assistant. 123 tests, CI, requirements, business rules and ADRs.
+  natural-language assistant. Unit, integration and component tests, CI, requirements docs and ADRs.
 
 ### University projects
 Team projects from my Software Engineering degree at PUCRS.
