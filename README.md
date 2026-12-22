@@ -27,8 +27,7 @@ TypeScript · Node.js · NestJS · PostgreSQL · React · Next.js
   that confirms orders through a saga with the inventory, with a transactional outbox, idempotent
   consumers, retries and a dead letter queue, tested against real databases with Testcontainers.
   A shared OpenTelemetry stack (Collector, Tempo, Prometheus, Loki, Grafana) where one trace
-  follows an order across both services and the broker. 45 tests, CI and ADRs. Next: an AI
-  service that uses the FbbStock API as tools.
+  follows an order across both services and the broker. 52 tests (93% line coverage), CI and ADRs.
 
 ### University projects
 Team projects from my Software Engineering degree at PUCRS.
