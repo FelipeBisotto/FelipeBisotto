@@ -16,6 +16,12 @@ TypeScript · Node.js · NestJS · PostgreSQL · React · Next.js
 - **AI:** AI agents, RAG, MCP, structured outputs
 
 ### Portfolio
+- **[Requirements Guide](https://github.com/FelipeBisotto/requirements-guide)**
+  Critical systems, such as aircraft, cars, trains and medical devices, depend on carefully
+  written requirements. Why doesn't the software we use every day?
+  A practical guide to functional and non-functional requirements based on INCOSE writing rules,
+  EARS and ISO/IEC 25010, with criticality levels, templates, worked examples, an agent skill and
+  an experimental AI agent that turns a product brief into requirements.
 - **[FbbStock: Inventory Management Platform](https://github.com/FelipeBisotto/inventory-management-platform)**
   Full stack inventory system built solo: FastAPI, PostgreSQL, React and TypeScript.
   Stock as an auditable ledger with concurrency-safe sales, dashboard, CSV/PDF reports and a
@@ -28,12 +34,7 @@ TypeScript · Node.js · NestJS · PostgreSQL · React · Next.js
   consumers, retries and a dead letter queue, tested against real databases with Testcontainers.
   A shared OpenTelemetry stack (Collector, Tempo, Prometheus, Loki, Grafana) where one trace
   follows an order across both services and the broker. 52 tests (93% line coverage), CI and ADRs.
-- **[Requirements Guide](https://github.com/FelipeBisotto/requirements-guide)**
-  Critical systems, such as aircraft, cars, trains and medical devices, depend on carefully
-  written requirements. Why doesn't the software we use every day?
-  A practical guide to functional and non-functional requirements based on INCOSE writing rules,
-  EARS and ISO/IEC 25010, with criticality levels, templates, worked examples, an agent skill and
-  an experimental AI agent that turns a product brief into requirements.
+
 
 ### University projects
 Team projects from my Software Engineering degree at PUCRS.
